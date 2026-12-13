@@ -1,0 +1,23 @@
+.card {
+  font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  font-size: 22px;
+  line-height: 1.45;
+  text-align: center;
+  color: #111113;
+  background: #ececec;
+  padding: 24px 16px;
+}
+.nightMode.card, .night_mode .card { color: #f4f4f6; background: #141414; }
+.step { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #69696e; margin-bottom: 18px; }
+.nightMode .step, .night_mode .step { color: rgba(244,244,246,.62); }
+.sentence { font-size: 30px; font-weight: 700; margin: 8px 0 12px; }
+.reading { font-size: 18px; color: #69696e; margin-bottom: 8px; }
+.translation { font-size: 20px; color: #69696e; margin-top: 10px; }
+.nightMode .reading, .nightMode .translation, .night_mode .reading, .night_mode .translation { color: rgba(244,244,246,.62); }
+.notes { font-size: 16px; margin-top: 14px; }
+.source { font-size: 13px; margin-top: 22px; color: #a1a1a6; }
+.source a { color: inherit; }
+.say { display: inline-block; margin-top: 18px; padding: 8px 16px; border-radius: 999px; background: #111113; color: #fff; font-size: 15px; font-weight: 700; }
+.nightMode .say, .night_mode .say { background: #f4f4f6; color: #111113; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #e0442a; margin-right: 8px; vertical-align: 1px; }
+hr#answer { border: 0; border-top: 1px solid #d0d0d4; margin: 22px auto; width: 60%; }
